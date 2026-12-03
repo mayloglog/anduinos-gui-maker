@@ -67,7 +67,10 @@ PYTHONPATH=src python3 src/anduinos_gui_maker.py --workspace ~/AnduinOS-2
 The declarative project file is `anduinos-gui-maker.aosproj`. `build.sh`
 compiles locales and stages the Python modules and helper into `obj/usr/`; it
 never deletes the apkg-owned `obj/<suite>_<arch>/` staging trees. It does not
-use `dpkg-deb`, PyInstaller or `pip --break-system-packages`.
+use `dpkg-deb`, PyInstaller or `pip --break-system-packages`. The installed
+launcher runs `python3 -m anduinos_gui_maker.anduinos_gui_maker` with the
+package root on `PYTHONPATH`, so relative imports resolve in the installed
+layout; direct script execution remains supported.
 
 ```bash
 apkg lint
@@ -88,6 +91,18 @@ installs .NET 10 and the `Aiursoft.Apkg.Client` tool, runs the unit tests,
 executes `apkg build --all`, and uploads `bin/*.deb` plus `bin/SHA256SUMS` as
 an artifact. It does not publish a GitHub Release or push packages anywhere;
 publishing to the Apkg repository is still handled by the GitLab pipeline.
+
+The workflow caches reusable inputs between runs:
+
+* the pinned `Aiursoft.Apkg.Client` tool, its shims and NuGet packages;
+* compiled `locale/` catalogs, keyed by the hash of `po/*.po`;
+* staged `obj/usr/` inputs, keyed by the hash of `src/*.py`, `data/helper` and
+  `build.sh`.
+
+`compile-locales.sh` and `build.sh` write hash stamps under `obj/` and skip
+work when the inputs are unchanged. apt packages are installed only when
+`msgfmt` is missing. The apkg-owned `obj/<suite>_<arch>/` trees are never
+cached or deleted by the prebuild step.
 
 ## Tests
 

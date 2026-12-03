@@ -15,7 +15,10 @@ import shutil
 from pathlib import Path
 from typing import List, Optional
 
-from workspace import validate_workspace
+try:
+    from .workspace import validate_workspace
+except ImportError:  # imported as a top-level module by the Polkit helper
+    from workspace import validate_workspace  # type: ignore[no-redef]
 
 TERMINALS = ("gnome-terminal", "org.gnome.Terminal", "xfce4-terminal", "konsole", "xterm")
 

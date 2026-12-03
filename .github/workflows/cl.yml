@@ -21,6 +21,7 @@ concurrency:
 env:
   PACKAGE_NAME: anduinos-gui-maker
   APKG_NUGET_SOURCE: https://nupkg.aiursoft.com/v3/index.json
+  APKG_VERSION: '10.0.79'
 
 jobs:
   build:
@@ -37,23 +38,56 @@ jobs:
         with:
           dotnet-version: '10.0.x'
 
-      - name: Install build tools
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y --no-install-recommends \
-            ca-certificates \
-            gettext \
-            python3
+      - name: Restore apkg CLI and NuGet cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.nuget/packages
+            ~/.dotnet/toolResolverCache
+            ~/.dotnet/tools/apkg
+            ~/.dotnet/tools/.store/aiursoft.apkg.client
+          key: ${{ runner.os }}-apkg-${{ env.APKG_VERSION }}
 
-      - name: Install apkg CLI
+      - name: Restore compiled locales
+        uses: actions/cache@v4
+        with:
+          path: |
+            locale
+            obj/locale-cache-key
+          key: ${{ runner.os }}-locales-${{ hashFiles('po/*.po') }}
+
+      - name: Restore staged package inputs
+        uses: actions/cache@v4
+        with:
+          path: |
+            obj/usr
+            obj/stage-cache-key
+          key: ${{ runner.os }}-stage-${{ hashFiles('src/*.py', 'data/helper', 'build.sh') }}
+
+      - name: Install build tools when missing
         run: |
-          dotnet tool install --global Aiursoft.Apkg.Client \
-            --add-source "$APKG_NUGET_SOURCE"
+          if command -v msgfmt >/dev/null 2>&1; then
+            echo "gettext is already installed."
+            exit 0
+          fi
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends gettext
+
+      - name: Install apkg CLI when missing
+        run: |
+          export PATH="$HOME/.dotnet/tools:$PATH"
+          if command -v apkg >/dev/null 2>&1; then
+            echo "apkg is already installed."
+          else
+            dotnet tool install --global Aiursoft.Apkg.Client \
+              --version "$APKG_VERSION" \
+              --add-source "$APKG_NUGET_SOURCE"
+          fi
           echo "$HOME/.dotnet/tools" >> "$GITHUB_PATH"
+          apkg --version
 
       - name: Show tool versions
         run: |
-          apkg --version
           msgfmt --version | head -n 1
           python3 --version
 

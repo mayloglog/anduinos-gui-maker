@@ -27,7 +27,11 @@ if __package__:
     from . import build_runner, config_schema, workspace
     from .config_editor import ArgsConfig, ConfigError
 else:
-    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    # In the installed layout the modules live in an anduinos_gui_maker/
+    # package beside this file; in a source checkout they are siblings.
+    here = Path(__file__).resolve().parent
+    package_dir = here / "anduinos_gui_maker"
+    sys.path.insert(0, str(package_dir if package_dir.is_dir() else here))
     import build_runner  # type: ignore[no-redef]
     import config_schema  # type: ignore[no-redef]
     import workspace  # type: ignore[no-redef]

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN"
+ "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
+<policyconfig>
+  <vendor>AnduinOS</vendor>
+  <vendor_url>https://www.anduinos.com</vendor_url>
+  <action id="com.anduinos.gui-maker.install-dependencies">
+    <description>Configure and build AnduinOS ISO images</description>
+    <description xml:lang="ar">تكوين وبناء صور ISO لـ AnduinOS</description>
+    <description xml:lang="zh_CN">配置并构建 AnduinOS ISO 镜像</description>
+    <description xml:lang="zh_HK">設定並建置 AnduinOS ISO 映像</description>
+    <description xml:lang="zh_TW">設定並建置 AnduinOS ISO 映像檔</description>
+    <description xml:lang="da">Konfigurer og byg AnduinOS ISO-afbilleder</description>
+    <description xml:lang="nl">AnduinOS ISO-images configureren en bouwen</description>
+    <description xml:lang="en_US">Configure and build AnduinOS ISO images</description>
+    <description xml:lang="en_GB">Configure and build AnduinOS ISO images</description>
+    <description xml:lang="fi">Määritä ja rakenna AnduinOS ISO -kuvia</description>
+    <description xml:lang="fr">Configurer et construire des images ISO AnduinOS</description>
+    <description xml:lang="de">AnduinOS ISO-Abbilder konfigurieren und erstellen</description>
+    <description xml:lang="el">Διαμόρφωση και δημιουργία εικόνων ISO του AnduinOS</description>
+    <description xml:lang="hr">Konfigurirajte i izgradite AnduinOS ISO slike</description>
+    <description xml:lang="hi">AnduinOS ISO इमेज को कॉन्फ़िगर और बिल्ड करें</description>
+    <description xml:lang="id">Konfigurasi dan bangun image ISO AnduinOS</description>
+    <description xml:lang="it">Configura e crea immagini ISO di AnduinOS</description>
+    <description xml:lang="ja">AnduinOS ISO イメージの設定とビルド</description>
+    <description xml:lang="ko">AnduinOS ISO 이미지 구성 및 빌드</description>
+    <description xml:lang="pl">Konfiguruj i buduj obrazy ISO AnduinOS</description>
+    <description xml:lang="pt">Configurar e criar imagens ISO do AnduinOS</description>
+    <description xml:lang="pt_BR">Configurar e criar imagens ISO do AnduinOS</description>
+    <description xml:lang="ro">Configurează și construiește imagini ISO AnduinOS</description>
+    <description xml:lang="ru">Настройка и сборка ISO-образов AnduinOS</description>
+    <description xml:lang="es">Configurar y crear imágenes ISO de AnduinOS</description>
+    <description xml:lang="sv">Konfigurera och bygg AnduinOS ISO-avbilder</description>
+    <description xml:lang="th">กำหนดค่าและสร้างภาพ ISO ของ AnduinOS</description>
+    <description xml:lang="tr">AnduinOS ISO görüntülerini yapılandır ve oluştur</description>
+    <description xml:lang="uk">Налаштування та збірка ISO-образів AnduinOS</description>
+    <description xml:lang="vi">Cấu hình và tạo ảnh ISO AnduinOS</description>
+    <message>Install dependencies (Polkit)</message>
+    <message xml:lang="ar">تثبيت التبعيات (Polkit)</message>
+    <message xml:lang="zh_CN">安装依赖 (Polkit)</message>
+    <message xml:lang="zh_HK">安裝相依套件 (Polkit)</message>
+    <message xml:lang="zh_TW">安裝相依套件 (Polkit)</message>
+    <message xml:lang="da">Installer afhængigheder (Polkit)</message>
+    <message xml:lang="nl">Afhankelijkheden installeren (Polkit)</message>
+    <message xml:lang="en_US">Install dependencies (Polkit)</message>
+    <message xml:lang="en_GB">Install dependencies (Polkit)</message>
+    <message xml:lang="fi">Asenna riippuvuudet (Polkit)</message>
+    <message xml:lang="fr">Installer les dépendances (Polkit)</message>
+    <message xml:lang="de">Abhängigkeiten installieren (Polkit)</message>
+    <message xml:lang="el">Εγκατάσταση εξαρτήσεων (Polkit)</message>
+    <message xml:lang="hr">Instaliraj zavisnosti (Polkit)</message>
+    <message xml:lang="hi">निर्भरताएँ इंस्टॉल करें (Polkit)</message>
+    <message xml:lang="id">Instal dependensi (Polkit)</message>
+    <message xml:lang="it">Installa le dipendenze (Polkit)</message>
+    <message xml:lang="ja">依存関係をインストール (Polkit)</message>
+    <message xml:lang="ko">종속성 설치 (Polkit)</message>
+    <message xml:lang="pl">Zainstaluj zależności (Polkit)</message>
+    <message xml:lang="pt">Instalar dependências (Polkit)</message>
+    <message xml:lang="pt_BR">Instalar dependências (Polkit)</message>
+    <message xml:lang="ro">Instalează dependențele (Polkit)</message>
+    <message xml:lang="ru">Установить зависимости (Polkit)</message>
+    <message xml:lang="es">Instalar dependencias (Polkit)</message>
+    <message xml:lang="sv">Installera beroenden (Polkit)</message>
+    <message xml:lang="th">ติดตั้งส่วนพึ่งพา (Polkit)</message>
+    <message xml:lang="tr">Bağımlılıkları kur (Polkit)</message>
+    <message xml:lang="uk">Встановити залежності (Polkit)</message>
+    <message xml:lang="vi">Cài đặt các phụ thuộc (Polkit)</message>
+    <defaults>
+      <allow_any>auth_admin_keep</allow_any>
+      <allow_inactive>auth_admin_keep</allow_inactive>
+      <allow_active>auth_admin_keep</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/lib/anduinos-gui-maker/helper</annotate>
+  </action>
+</policyconfig>

@@ -1,0 +1,115 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: anduinos-gui-maker 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/AiursoftWeb/AnduinOS-Packages/issues\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en_GB\n"
+
+#. English (United Kingdom)
+msgid "AnduinOS GUI Maker"
+msgstr "AnduinOS GUI Maker"
+
+msgid "Configure and build AnduinOS ISO images"
+msgstr "Configure and build AnduinOS ISO images"
+
+msgid "Workspace"
+msgstr "Workspace"
+
+msgid "Select..."
+msgstr "Select..."
+
+msgid "Clone AnduinOS-2"
+msgstr "Clone AnduinOS-2"
+
+msgid "Save configuration"
+msgstr "Save configuration"
+
+msgid "Install dependencies (Polkit)"
+msgstr "Install dependencies (Polkit)"
+
+msgid "Build in terminal"
+msgstr "Build in terminal"
+
+msgid "Build"
+msgstr "Build"
+
+msgid "Build log"
+msgstr "Build log"
+
+msgid "Build started. Follow the log for progress."
+msgstr "Build started. Follow the log for progress."
+
+msgid "Cloning AnduinOS-2 workspace..."
+msgstr "Cloning AnduinOS-2 workspace..."
+
+msgid "Configuration saved."
+msgstr "Configuration saved."
+
+msgid "No supported terminal emulator found"
+msgstr "No supported terminal emulator found"
+
+msgid "Show build log window"
+msgstr "Show build log window"
+
+msgid "Workspace is missing. Clone it before building."
+msgstr "Workspace is missing. Clone it before building."
+
+msgid "System"
+msgstr "System"
+
+msgid "Repositories"
+msgstr "Repositories"
+
+msgid "Language and region"
+msgstr "Language and region"
+
+msgid "Build environment"
+msgstr "Build environment"
+
+msgid "Ubuntu suite"
+msgstr "Ubuntu suite"
+
+msgid "Distribution name"
+msgstr "Distribution name"
+
+msgid "Display name"
+msgstr "Display name"
+
+msgid "Version"
+msgstr "Version"
+
+msgid "Architecture"
+msgstr "Architecture"
+
+msgid "APT mirror"
+msgstr "APT mirror"
+
+msgid "APKG server"
+msgstr "APKG server"
+
+msgid "Signing certificate"
+msgstr "Signing certificate"
+
+msgid "APT config package"
+msgstr "APT config package"
+
+msgid "Language pack codes"
+msgstr "Language pack codes"
+
+msgid "Live regions"
+msgstr "Live regions"
+
+msgid "Frontend"
+msgstr "Frontend"
+
+msgid "Build locale"
+msgstr "Build locale"
+
+msgid "Build language"
+msgstr "Build language"
+
+msgid "Language list"
+msgstr "Language list"
+

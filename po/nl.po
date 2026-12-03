@@ -1,0 +1,115 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: anduinos-gui-maker 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/AiursoftWeb/AnduinOS-Packages/issues\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: nl\n"
+
+#. Nederlands
+msgid "AnduinOS GUI Maker"
+msgstr "AnduinOS GUI Maker"
+
+msgid "Configure and build AnduinOS ISO images"
+msgstr "AnduinOS ISO-images configureren en bouwen"
+
+msgid "Workspace"
+msgstr "Werkruimte"
+
+msgid "Select..."
+msgstr "Selecteren..."
+
+msgid "Clone AnduinOS-2"
+msgstr "AnduinOS-2 klonen"
+
+msgid "Save configuration"
+msgstr "Configuratie opslaan"
+
+msgid "Install dependencies (Polkit)"
+msgstr "Afhankelijkheden installeren (Polkit)"
+
+msgid "Build in terminal"
+msgstr "Bouwen in terminal"
+
+msgid "Build"
+msgstr "Bouwen"
+
+msgid "Build log"
+msgstr "Bouwlogboek"
+
+msgid "Build started. Follow the log for progress."
+msgstr "Bouw gestart. Volg het logboek voor de voortgang."
+
+msgid "Cloning AnduinOS-2 workspace..."
+msgstr "AnduinOS-2-werkruimte klonen..."
+
+msgid "Configuration saved."
+msgstr "Configuratie opgeslagen."
+
+msgid "No supported terminal emulator found"
+msgstr "Geen ondersteunde terminalemulator gevonden"
+
+msgid "Show build log window"
+msgstr "Bouwlogboekvenster tonen"
+
+msgid "Workspace is missing. Clone it before building."
+msgstr "Werkruimte ontbreekt. Kloon deze eerst voordat u bouwt."
+
+msgid "System"
+msgstr "Systeem"
+
+msgid "Repositories"
+msgstr "Pakketbronnen"
+
+msgid "Language and region"
+msgstr "Taal en regio"
+
+msgid "Build environment"
+msgstr "Bouwomgeving"
+
+msgid "Ubuntu suite"
+msgstr "Ubuntu-reeks"
+
+msgid "Distribution name"
+msgstr "Naam van distributie"
+
+msgid "Display name"
+msgstr "Weergavenaam"
+
+msgid "Version"
+msgstr "Versie"
+
+msgid "Architecture"
+msgstr "Architectuur"
+
+msgid "APT mirror"
+msgstr "APT-spiegel"
+
+msgid "APKG server"
+msgstr "APKG-server"
+
+msgid "Signing certificate"
+msgstr "Ondertekeningscertificaat"
+
+msgid "APT config package"
+msgstr "APT-configuratiepakket"
+
+msgid "Language pack codes"
+msgstr "Taalpakketcodes"
+
+msgid "Live regions"
+msgstr "Live-regio's"
+
+msgid "Frontend"
+msgstr "Frontend"
+
+msgid "Build locale"
+msgstr "Bouwlocale"
+
+msgid "Build language"
+msgstr "Bouwtaal"
+
+msgid "Language list"
+msgstr "Taallijst"
+

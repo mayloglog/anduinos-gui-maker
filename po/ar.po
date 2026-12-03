@@ -1,0 +1,115 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: anduinos-gui-maker 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/AiursoftWeb/AnduinOS-Packages/issues\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ar\n"
+
+#. العربية
+msgid "AnduinOS GUI Maker"
+msgstr "AnduinOS GUI Maker"
+
+msgid "Configure and build AnduinOS ISO images"
+msgstr "تكوين وبناء صور ISO لـ AnduinOS"
+
+msgid "Workspace"
+msgstr "مساحة العمل"
+
+msgid "Select..."
+msgstr "تحديد..."
+
+msgid "Clone AnduinOS-2"
+msgstr "استنساخ AnduinOS-2"
+
+msgid "Save configuration"
+msgstr "حفظ التهيئة"
+
+msgid "Install dependencies (Polkit)"
+msgstr "تثبيت التبعيات (Polkit)"
+
+msgid "Build in terminal"
+msgstr "البناء في الطرفية"
+
+msgid "Build"
+msgstr "بناء"
+
+msgid "Build log"
+msgstr "سجل البناء"
+
+msgid "Build started. Follow the log for progress."
+msgstr "بدأ البناء. تابع السجل لمعرفة التقدم."
+
+msgid "Cloning AnduinOS-2 workspace..."
+msgstr "جارٍ استنساخ مساحة عمل AnduinOS-2..."
+
+msgid "Configuration saved."
+msgstr "تم حفظ التهيئة."
+
+msgid "No supported terminal emulator found"
+msgstr "لم يتم العثور على محاكي طرفية مدعوم"
+
+msgid "Show build log window"
+msgstr "إظهار نافذة سجل البناء"
+
+msgid "Workspace is missing. Clone it before building."
+msgstr "مساحة العمل مفقودة. قم باستنساخها قبل البناء."
+
+msgid "System"
+msgstr "النظام"
+
+msgid "Repositories"
+msgstr "المستودعات"
+
+msgid "Language and region"
+msgstr "اللغة والمنطقة"
+
+msgid "Build environment"
+msgstr "بيئة البناء"
+
+msgid "Ubuntu suite"
+msgstr "سلسلة Ubuntu"
+
+msgid "Distribution name"
+msgstr "اسم التوزيعة"
+
+msgid "Display name"
+msgstr "الاسم المعروض"
+
+msgid "Version"
+msgstr "الإصدار"
+
+msgid "Architecture"
+msgstr "المعمارية"
+
+msgid "APT mirror"
+msgstr "مرآة APT"
+
+msgid "APKG server"
+msgstr "خادم APKG"
+
+msgid "Signing certificate"
+msgstr "شهادة التوقيع"
+
+msgid "APT config package"
+msgstr "حزمة تهيئة APT"
+
+msgid "Language pack codes"
+msgstr "رموز حزم اللغات"
+
+msgid "Live regions"
+msgstr "مناطق البث المباشر"
+
+msgid "Frontend"
+msgstr "الواجهة الأمامية"
+
+msgid "Build locale"
+msgstr "لغة البناء"
+
+msgid "Build language"
+msgstr "لغة بيئة البناء"
+
+msgid "Language list"
+msgstr "قائمة اللغات"
+

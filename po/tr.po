@@ -1,0 +1,115 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: anduinos-gui-maker 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/AiursoftWeb/AnduinOS-Packages/issues\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: tr\n"
+
+#. Türkçe
+msgid "AnduinOS GUI Maker"
+msgstr "AnduinOS GUI Maker"
+
+msgid "Configure and build AnduinOS ISO images"
+msgstr "AnduinOS ISO görüntülerini yapılandır ve oluştur"
+
+msgid "Workspace"
+msgstr "Çalışma alanı"
+
+msgid "Select..."
+msgstr "Seç..."
+
+msgid "Clone AnduinOS-2"
+msgstr "AnduinOS-2'yi klonla"
+
+msgid "Save configuration"
+msgstr "Yapılandırmayı kaydet"
+
+msgid "Install dependencies (Polkit)"
+msgstr "Bağımlılıkları kur (Polkit)"
+
+msgid "Build in terminal"
+msgstr "Terminalde oluştur"
+
+msgid "Build"
+msgstr "Oluştur"
+
+msgid "Build log"
+msgstr "Oluşturma günlüğü"
+
+msgid "Build started. Follow the log for progress."
+msgstr "Oluşturma başladı. İlerlemeyi günlükten izleyin."
+
+msgid "Cloning AnduinOS-2 workspace..."
+msgstr "AnduinOS-2 çalışma alanı klonlanıyor..."
+
+msgid "Configuration saved."
+msgstr "Yapılandırma kaydedildi."
+
+msgid "No supported terminal emulator found"
+msgstr "Desteklenen bir terminal emülatörü bulunamadı"
+
+msgid "Show build log window"
+msgstr "Oluşturma günlüğü penceresini göster"
+
+msgid "Workspace is missing. Clone it before building."
+msgstr "Çalışma alanı eksik. Oluşturmadan önce klonlayın."
+
+msgid "System"
+msgstr "Sistem"
+
+msgid "Repositories"
+msgstr "Depolar"
+
+msgid "Language and region"
+msgstr "Dil ve bölge"
+
+msgid "Build environment"
+msgstr "Oluşturma ortamı"
+
+msgid "Ubuntu suite"
+msgstr "Ubuntu serisi"
+
+msgid "Distribution name"
+msgstr "Dağıtım adı"
+
+msgid "Display name"
+msgstr "Görünen ad"
+
+msgid "Version"
+msgstr "Sürüm"
+
+msgid "Architecture"
+msgstr "Mimari"
+
+msgid "APT mirror"
+msgstr "APT aynası"
+
+msgid "APKG server"
+msgstr "APKG sunucusu"
+
+msgid "Signing certificate"
+msgstr "İmza sertifikası"
+
+msgid "APT config package"
+msgstr "APT yapılandırma paketi"
+
+msgid "Language pack codes"
+msgstr "Dil paketi kodları"
+
+msgid "Live regions"
+msgstr "Canlı bölgeler"
+
+msgid "Frontend"
+msgstr "Ön yüz"
+
+msgid "Build locale"
+msgstr "Oluşturma yereli"
+
+msgid "Build language"
+msgstr "Oluşturma dili"
+
+msgid "Language list"
+msgstr "Dil listesi"
+

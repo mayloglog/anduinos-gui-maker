@@ -1,0 +1,115 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: anduinos-gui-maker 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/AiursoftWeb/AnduinOS-Packages/issues\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: es\n"
+
+#. Español
+msgid "AnduinOS GUI Maker"
+msgstr "AnduinOS GUI Maker"
+
+msgid "Configure and build AnduinOS ISO images"
+msgstr "Configurar y crear imágenes ISO de AnduinOS"
+
+msgid "Workspace"
+msgstr "Espacio de trabajo"
+
+msgid "Select..."
+msgstr "Seleccionar..."
+
+msgid "Clone AnduinOS-2"
+msgstr "Clonar AnduinOS-2"
+
+msgid "Save configuration"
+msgstr "Guardar configuración"
+
+msgid "Install dependencies (Polkit)"
+msgstr "Instalar dependencias (Polkit)"
+
+msgid "Build in terminal"
+msgstr "Crear en el terminal"
+
+msgid "Build"
+msgstr "Crear"
+
+msgid "Build log"
+msgstr "Registro de creación"
+
+msgid "Build started. Follow the log for progress."
+msgstr "La creación ha comenzado. Siga el progreso en el registro."
+
+msgid "Cloning AnduinOS-2 workspace..."
+msgstr "Clonando el espacio de trabajo AnduinOS-2..."
+
+msgid "Configuration saved."
+msgstr "Configuración guardada."
+
+msgid "No supported terminal emulator found"
+msgstr "No se encontró ningún emulador de terminal compatible"
+
+msgid "Show build log window"
+msgstr "Mostrar la ventana del registro de creación"
+
+msgid "Workspace is missing. Clone it before building."
+msgstr "Falta el espacio de trabajo. Clónelo antes de crear."
+
+msgid "System"
+msgstr "Sistema"
+
+msgid "Repositories"
+msgstr "Repositorios"
+
+msgid "Language and region"
+msgstr "Idioma y región"
+
+msgid "Build environment"
+msgstr "Entorno de creación"
+
+msgid "Ubuntu suite"
+msgstr "Serie Ubuntu"
+
+msgid "Distribution name"
+msgstr "Nombre de la distribución"
+
+msgid "Display name"
+msgstr "Nombre mostrado"
+
+msgid "Version"
+msgstr "Versión"
+
+msgid "Architecture"
+msgstr "Arquitectura"
+
+msgid "APT mirror"
+msgstr "Espejo APT"
+
+msgid "APKG server"
+msgstr "Servidor APKG"
+
+msgid "Signing certificate"
+msgstr "Certificado de firma"
+
+msgid "APT config package"
+msgstr "Paquete de configuración APT"
+
+msgid "Language pack codes"
+msgstr "Códigos de paquetes de idioma"
+
+msgid "Live regions"
+msgstr "Regiones Live"
+
+msgid "Frontend"
+msgstr "Frontend"
+
+msgid "Build locale"
+msgstr "Locale de creación"
+
+msgid "Build language"
+msgstr "Idioma de creación"
+
+msgid "Language list"
+msgstr "Lista de idiomas"
+

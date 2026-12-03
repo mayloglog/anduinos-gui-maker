@@ -1,0 +1,115 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: anduinos-gui-maker 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/AiursoftWeb/AnduinOS-Packages/issues\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ko\n"
+
+#. 한국어
+msgid "AnduinOS GUI Maker"
+msgstr "AnduinOS GUI Maker"
+
+msgid "Configure and build AnduinOS ISO images"
+msgstr "AnduinOS ISO 이미지 구성 및 빌드"
+
+msgid "Workspace"
+msgstr "작업 공간"
+
+msgid "Select..."
+msgstr "선택..."
+
+msgid "Clone AnduinOS-2"
+msgstr "AnduinOS-2 복제"
+
+msgid "Save configuration"
+msgstr "구성 저장"
+
+msgid "Install dependencies (Polkit)"
+msgstr "종속성 설치 (Polkit)"
+
+msgid "Build in terminal"
+msgstr "터미널에서 빌드"
+
+msgid "Build"
+msgstr "빌드"
+
+msgid "Build log"
+msgstr "빌드 로그"
+
+msgid "Build started. Follow the log for progress."
+msgstr "빌드가 시작되었습니다. 진행 상황은 로그를 확인하세요."
+
+msgid "Cloning AnduinOS-2 workspace..."
+msgstr "AnduinOS-2 작업 공간 복제 중..."
+
+msgid "Configuration saved."
+msgstr "구성이 저장되었습니다."
+
+msgid "No supported terminal emulator found"
+msgstr "지원되는 터미널 에뮬레이터를 찾을 수 없습니다"
+
+msgid "Show build log window"
+msgstr "빌드 로그 창 표시"
+
+msgid "Workspace is missing. Clone it before building."
+msgstr "작업 공간이 없습니다. 빌드 전에 복제하세요."
+
+msgid "System"
+msgstr "시스템"
+
+msgid "Repositories"
+msgstr "저장소"
+
+msgid "Language and region"
+msgstr "언어 및 지역"
+
+msgid "Build environment"
+msgstr "빌드 환경"
+
+msgid "Ubuntu suite"
+msgstr "Ubuntu 시리즈"
+
+msgid "Distribution name"
+msgstr "배포판 이름"
+
+msgid "Display name"
+msgstr "표시 이름"
+
+msgid "Version"
+msgstr "버전"
+
+msgid "Architecture"
+msgstr "아키텍처"
+
+msgid "APT mirror"
+msgstr "APT 미러"
+
+msgid "APKG server"
+msgstr "APKG 서버"
+
+msgid "Signing certificate"
+msgstr "서명 인증서"
+
+msgid "APT config package"
+msgstr "APT 구성 패키지"
+
+msgid "Language pack codes"
+msgstr "언어 팩 코드"
+
+msgid "Live regions"
+msgstr "라이브 지역"
+
+msgid "Frontend"
+msgstr "프런트엔드"
+
+msgid "Build locale"
+msgstr "빌드 로케일"
+
+msgid "Build language"
+msgstr "빌드 언어"
+
+msgid "Language list"
+msgstr "언어 목록"
+

@@ -1,0 +1,115 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: anduinos-gui-maker 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/AiursoftWeb/AnduinOS-Packages/issues\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: el\n"
+
+#. Ελληνικά
+msgid "AnduinOS GUI Maker"
+msgstr "AnduinOS GUI Maker"
+
+msgid "Configure and build AnduinOS ISO images"
+msgstr "Διαμόρφωση και δημιουργία εικόνων ISO του AnduinOS"
+
+msgid "Workspace"
+msgstr "Χώρος εργασίας"
+
+msgid "Select..."
+msgstr "Επιλογή..."
+
+msgid "Clone AnduinOS-2"
+msgstr "Κλωνοποίηση του AnduinOS-2"
+
+msgid "Save configuration"
+msgstr "Αποθήκευση ρυθμίσεων"
+
+msgid "Install dependencies (Polkit)"
+msgstr "Εγκατάσταση εξαρτήσεων (Polkit)"
+
+msgid "Build in terminal"
+msgstr "Δημιουργία στο τερματικό"
+
+msgid "Build"
+msgstr "Δημιουργία"
+
+msgid "Build log"
+msgstr "Αρχείο καταγραφής δημιουργίας"
+
+msgid "Build started. Follow the log for progress."
+msgstr "Η δημιουργία ξεκίνησε. Παρακολουθήστε την πρόοδο στο αρχείο καταγραφής."
+
+msgid "Cloning AnduinOS-2 workspace..."
+msgstr "Κλωνοποίηση του χώρου εργασίας AnduinOS-2..."
+
+msgid "Configuration saved."
+msgstr "Οι ρυθμίσεις αποθηκεύτηκαν."
+
+msgid "No supported terminal emulator found"
+msgstr "Δεν βρέθηκε υποστηριζόμενος εξομοιωτής τερματικού"
+
+msgid "Show build log window"
+msgstr "Εμφάνιση παραθύρου αρχείου καταγραφής"
+
+msgid "Workspace is missing. Clone it before building."
+msgstr "Ο χώρος εργασίας λείπει. Κλωνοποιήστε τον πριν τη δημιουργία."
+
+msgid "System"
+msgstr "Σύστημα"
+
+msgid "Repositories"
+msgstr "Αποθετήρια"
+
+msgid "Language and region"
+msgstr "Γλώσσα και περιοχή"
+
+msgid "Build environment"
+msgstr "Περιβάλλον δημιουργίας"
+
+msgid "Ubuntu suite"
+msgstr "Σειρά Ubuntu"
+
+msgid "Distribution name"
+msgstr "Όνομα διανομής"
+
+msgid "Display name"
+msgstr "Εμφανιζόμενο όνομα"
+
+msgid "Version"
+msgstr "Έκδοση"
+
+msgid "Architecture"
+msgstr "Αρχιτεκτονική"
+
+msgid "APT mirror"
+msgstr "Καθρέφτης APT"
+
+msgid "APKG server"
+msgstr "Διακομιστής APKG"
+
+msgid "Signing certificate"
+msgstr "Πιστοποιητικό υπογραφής"
+
+msgid "APT config package"
+msgstr "Πακέτο ρυθμίσεων APT"
+
+msgid "Language pack codes"
+msgstr "Κωδικοί πακέτων γλώσσας"
+
+msgid "Live regions"
+msgstr "Περιοχές Live"
+
+msgid "Frontend"
+msgstr "Frontend"
+
+msgid "Build locale"
+msgstr "Τοπικότητα δημιουργίας"
+
+msgid "Build language"
+msgstr "Γλώσσα δημιουργίας"
+
+msgid "Language list"
+msgstr "Λίστα γλωσσών"
+

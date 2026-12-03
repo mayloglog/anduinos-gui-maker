@@ -1,0 +1,115 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: anduinos-gui-maker 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/AiursoftWeb/AnduinOS-Packages/issues\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fi\n"
+
+#. Suomi
+msgid "AnduinOS GUI Maker"
+msgstr "AnduinOS GUI Maker"
+
+msgid "Configure and build AnduinOS ISO images"
+msgstr "Määritä ja rakenna AnduinOS ISO -kuvia"
+
+msgid "Workspace"
+msgstr "Työtila"
+
+msgid "Select..."
+msgstr "Valitse..."
+
+msgid "Clone AnduinOS-2"
+msgstr "Kloonaa AnduinOS-2"
+
+msgid "Save configuration"
+msgstr "Tallenna asetukset"
+
+msgid "Install dependencies (Polkit)"
+msgstr "Asenna riippuvuudet (Polkit)"
+
+msgid "Build in terminal"
+msgstr "Rakenna terminaalissa"
+
+msgid "Build"
+msgstr "Rakenna"
+
+msgid "Build log"
+msgstr "Rakennusloki"
+
+msgid "Build started. Follow the log for progress."
+msgstr "Rakennus aloitettu. Seuraa edistymistä lokista."
+
+msgid "Cloning AnduinOS-2 workspace..."
+msgstr "Kloonataan AnduinOS-2-työtilaa..."
+
+msgid "Configuration saved."
+msgstr "Asetukset tallennettu."
+
+msgid "No supported terminal emulator found"
+msgstr "Tuettua terminaaliemulaattoria ei löytynyt"
+
+msgid "Show build log window"
+msgstr "Näytä rakennusloki-ikkuna"
+
+msgid "Workspace is missing. Clone it before building."
+msgstr "Työtilaa ei ole. Kloonaa se ennen rakentamista."
+
+msgid "System"
+msgstr "Järjestelmä"
+
+msgid "Repositories"
+msgstr "Pakettilähteet"
+
+msgid "Language and region"
+msgstr "Kieli ja alue"
+
+msgid "Build environment"
+msgstr "Rakennusympäristö"
+
+msgid "Ubuntu suite"
+msgstr "Ubuntu-julkaisu"
+
+msgid "Distribution name"
+msgstr "Jakelun nimi"
+
+msgid "Display name"
+msgstr "Näyttönimi"
+
+msgid "Version"
+msgstr "Versio"
+
+msgid "Architecture"
+msgstr "Arkkitehtuuri"
+
+msgid "APT mirror"
+msgstr "APT-peili"
+
+msgid "APKG server"
+msgstr "APKG-palvelin"
+
+msgid "Signing certificate"
+msgstr "Allekirjoitusvarmenne"
+
+msgid "APT config package"
+msgstr "APT-asetuspaketti"
+
+msgid "Language pack codes"
+msgstr "Kielipakettikoodit"
+
+msgid "Live regions"
+msgstr "Live-alueet"
+
+msgid "Frontend"
+msgstr "Frontend"
+
+msgid "Build locale"
+msgstr "Rakennusympäristön kieli"
+
+msgid "Build language"
+msgstr "Rakennuskieli"
+
+msgid "Language list"
+msgstr "Kielilista"
+

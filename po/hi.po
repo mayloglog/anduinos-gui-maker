@@ -1,0 +1,115 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: anduinos-gui-maker 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/AiursoftWeb/AnduinOS-Packages/issues\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: hi\n"
+
+#. हिन्दी
+msgid "AnduinOS GUI Maker"
+msgstr "AnduinOS GUI Maker"
+
+msgid "Configure and build AnduinOS ISO images"
+msgstr "AnduinOS ISO इमेज को कॉन्फ़िगर और बिल्ड करें"
+
+msgid "Workspace"
+msgstr "कार्यक्षेत्र"
+
+msgid "Select..."
+msgstr "चुनें..."
+
+msgid "Clone AnduinOS-2"
+msgstr "AnduinOS-2 को क्लोन करें"
+
+msgid "Save configuration"
+msgstr "कॉन्फ़िगरेशन सहेजें"
+
+msgid "Install dependencies (Polkit)"
+msgstr "निर्भरताएँ इंस्टॉल करें (Polkit)"
+
+msgid "Build in terminal"
+msgstr "टर्मिनल में बिल्ड करें"
+
+msgid "Build"
+msgstr "बिल्ड"
+
+msgid "Build log"
+msgstr "बिल्ड लॉग"
+
+msgid "Build started. Follow the log for progress."
+msgstr "बिल्ड शुरू हो गया। प्रगति के लिए लॉग देखें।"
+
+msgid "Cloning AnduinOS-2 workspace..."
+msgstr "AnduinOS-2 कार्यक्षेत्र को क्लोन किया जा रहा है..."
+
+msgid "Configuration saved."
+msgstr "कॉन्फ़िगरेशन सहेजा गया।"
+
+msgid "No supported terminal emulator found"
+msgstr "कोई समर्थित टर्मिनल एमुलेटर नहीं मिला"
+
+msgid "Show build log window"
+msgstr "बिल्ड लॉग विंडो दिखाएँ"
+
+msgid "Workspace is missing. Clone it before building."
+msgstr "कार्यक्षेत्र मौजूद नहीं है। बिल्ड से पहले इसे क्लोन करें।"
+
+msgid "System"
+msgstr "सिस्टम"
+
+msgid "Repositories"
+msgstr "रिपॉजिटरी"
+
+msgid "Language and region"
+msgstr "भाषा और क्षेत्र"
+
+msgid "Build environment"
+msgstr "बिल्ड वातावरण"
+
+msgid "Ubuntu suite"
+msgstr "Ubuntu श्रृंखला"
+
+msgid "Distribution name"
+msgstr "डिस्ट्रो का नाम"
+
+msgid "Display name"
+msgstr "प्रदर्शित नाम"
+
+msgid "Version"
+msgstr "संस्करण"
+
+msgid "Architecture"
+msgstr "आर्किटेक्चर"
+
+msgid "APT mirror"
+msgstr "APT मिरर"
+
+msgid "APKG server"
+msgstr "APKG सर्वर"
+
+msgid "Signing certificate"
+msgstr "हस्ताक्षर प्रमाणपत्र"
+
+msgid "APT config package"
+msgstr "APT कॉन्फ़िगरेशन पैकेज"
+
+msgid "Language pack codes"
+msgstr "भाषा पैकेज कोड"
+
+msgid "Live regions"
+msgstr "लाइव क्षेत्र"
+
+msgid "Frontend"
+msgstr "फ़्रंटएंड"
+
+msgid "Build locale"
+msgstr "बिल्ड लोकेल"
+
+msgid "Build language"
+msgstr "बिल्ड भाषा"
+
+msgid "Language list"
+msgstr "भाषा सूची"
+

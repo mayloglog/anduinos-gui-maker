@@ -1,0 +1,56 @@
+<Project Sdk="Aiursoft.Apkg.Sdk">
+  <PropertyGroup>
+    <PackageName>anduinos-gui-maker</PackageName>
+    <PackageVersion>1.0.0-1+$(SuiteShortName)</PackageVersion>
+    <Maintainer>AnduinOS Team &lt;anduin@aiursoft.com&gt;</Maintainer>
+    <PackageDescription>GTK 4 / Libadwaita configuration frontend for the standard AnduinOS-2 ISO build pipeline</PackageDescription>
+    <Section>admin</Section>
+    <PackageHomepage>https://www.anduinos.com</PackageHomepage>
+    <RepositoryUrl>https://github.com/AiursoftWeb/AnduinOS-Packages</RepositoryUrl>
+    <LicenseType>GPL-3.0</LicenseType>
+    <AppStreamDeveloperName>AnduinOS Team</AppStreamDeveloperName>
+    <AppStreamMetadataLicense>CC0-1.0</AppStreamMetadataLicense>
+    <TargetDistro>anduinos</TargetDistro>
+    <TargetSuites>noble-addon resolute-addon stonking-addon</TargetSuites>
+    <TargetArchitectures>amd64 arm64</TargetArchitectures>
+    <Component>main</Component>
+    <SuiteShortNameMap>noble-addon=noble resolute-addon=resolute stonking-addon=stonking</SuiteShortNameMap>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <DependencyCheckSource Url="https://mirror.aiursoft.com/ubuntu" SuiteMap="noble-addon=noble resolute-addon=resolute stonking-addon=stonking" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Dependency Include="python3" />
+    <Dependency Include="python3-gi" />
+    <Dependency Include="gir1.2-gtk-4.0" />
+    <Dependency Include="gir1.2-adw-1" />
+    <Dependency Include="polkitd" />
+    <Dependency Include="git" />
+    <Dependency Include="make" />
+    <Recommend Include="gnome-terminal" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PrebuildCommand Run="bash build.sh amd64" Condition="'$(Arch)' == 'amd64'" />
+    <PrebuildCommand Run="bash build.sh arm64" Condition="'$(Arch)' == 'arm64'" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <IncludeScript Include="obj/usr/bin/anduinos-gui-maker" Target="/usr/bin/anduinos-gui-maker" />
+    <IncludeFile Include="obj/usr/lib/anduinos-gui-maker/anduinos_gui_maker.py" Target="/usr/lib/anduinos-gui-maker/anduinos_gui_maker.py" />
+    <IncludeScript Include="obj/usr/lib/anduinos-gui-maker/helper" Target="/usr/lib/anduinos-gui-maker/helper" />
+    <IncludeFolder Include="obj/usr/lib/anduinos-gui-maker/anduinos_gui_maker" Target="/usr/lib/anduinos-gui-maker/anduinos_gui_maker" />
+    <IncludeFile Include="data/com.anduinos.GuiMaker.policy" Target="/usr/share/polkit-1/actions/com.anduinos.GuiMaker.policy" />
+    <IncludeFolder Include="locale" Target="/usr/share/locale" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <AppStreamApplication Include="data/com.anduinos.GuiMaker.desktop" Icon="data/com.anduinos.GuiMaker.svg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <TestCommand Name="source" Profile="anduinos-package-release-test" Run="PYTHONPATH=src LANGUAGE=C python3 -m unittest discover -s tests -v" TimeoutSeconds="300" />
+  </ItemGroup>
+</Project>

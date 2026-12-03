@@ -1,0 +1,115 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: anduinos-gui-maker 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/AiursoftWeb/AnduinOS-Packages/issues\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fr\n"
+
+#. Français
+msgid "AnduinOS GUI Maker"
+msgstr "AnduinOS GUI Maker"
+
+msgid "Configure and build AnduinOS ISO images"
+msgstr "Configurer et construire des images ISO AnduinOS"
+
+msgid "Workspace"
+msgstr "Espace de travail"
+
+msgid "Select..."
+msgstr "Sélectionner..."
+
+msgid "Clone AnduinOS-2"
+msgstr "Cloner AnduinOS-2"
+
+msgid "Save configuration"
+msgstr "Enregistrer la configuration"
+
+msgid "Install dependencies (Polkit)"
+msgstr "Installer les dépendances (Polkit)"
+
+msgid "Build in terminal"
+msgstr "Construire dans le terminal"
+
+msgid "Build"
+msgstr "Construire"
+
+msgid "Build log"
+msgstr "Journal de construction"
+
+msgid "Build started. Follow the log for progress."
+msgstr "Construction lancée. Suivez le journal pour la progression."
+
+msgid "Cloning AnduinOS-2 workspace..."
+msgstr "Clonage de l'espace de travail AnduinOS-2..."
+
+msgid "Configuration saved."
+msgstr "Configuration enregistrée."
+
+msgid "No supported terminal emulator found"
+msgstr "Aucun émulateur de terminal pris en charge trouvé"
+
+msgid "Show build log window"
+msgstr "Afficher la fenêtre du journal de construction"
+
+msgid "Workspace is missing. Clone it before building."
+msgstr "Espace de travail manquant. Clonez-le avant de construire."
+
+msgid "System"
+msgstr "Système"
+
+msgid "Repositories"
+msgstr "Dépôts"
+
+msgid "Language and region"
+msgstr "Langue et région"
+
+msgid "Build environment"
+msgstr "Environnement de construction"
+
+msgid "Ubuntu suite"
+msgstr "Suite Ubuntu"
+
+msgid "Distribution name"
+msgstr "Nom de la distribution"
+
+msgid "Display name"
+msgstr "Nom affiché"
+
+msgid "Version"
+msgstr "Version"
+
+msgid "Architecture"
+msgstr "Architecture"
+
+msgid "APT mirror"
+msgstr "Miroir APT"
+
+msgid "APKG server"
+msgstr "Serveur APKG"
+
+msgid "Signing certificate"
+msgstr "Certificat de signature"
+
+msgid "APT config package"
+msgstr "Paquet de configuration APT"
+
+msgid "Language pack codes"
+msgstr "Codes des paquets de langues"
+
+msgid "Live regions"
+msgstr "Régions Live"
+
+msgid "Frontend"
+msgstr "Frontend"
+
+msgid "Build locale"
+msgstr "Locale de construction"
+
+msgid "Build language"
+msgstr "Langue de construction"
+
+msgid "Language list"
+msgstr "Liste des langues"
+

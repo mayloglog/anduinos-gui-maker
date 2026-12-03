@@ -1,0 +1,115 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: anduinos-gui-maker 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/AiursoftWeb/AnduinOS-Packages/issues\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_CN\n"
+
+#. 中文(简体)
+msgid "AnduinOS GUI Maker"
+msgstr "AnduinOS 图形配置器"
+
+msgid "Configure and build AnduinOS ISO images"
+msgstr "配置并构建 AnduinOS ISO 镜像"
+
+msgid "Workspace"
+msgstr "工作目录"
+
+msgid "Select..."
+msgstr "选择..."
+
+msgid "Clone AnduinOS-2"
+msgstr "克隆 AnduinOS-2"
+
+msgid "Save configuration"
+msgstr "保存配置"
+
+msgid "Install dependencies (Polkit)"
+msgstr "安装依赖 (Polkit)"
+
+msgid "Build in terminal"
+msgstr "在终端中构建"
+
+msgid "Build"
+msgstr "构建"
+
+msgid "Build log"
+msgstr "构建日志"
+
+msgid "Build started. Follow the log for progress."
+msgstr "构建已开始。请查看日志了解进度。"
+
+msgid "Cloning AnduinOS-2 workspace..."
+msgstr "正在克隆 AnduinOS-2 工作目录..."
+
+msgid "Configuration saved."
+msgstr "配置已保存。"
+
+msgid "No supported terminal emulator found"
+msgstr "未找到受支持的终端模拟器"
+
+msgid "Show build log window"
+msgstr "显示构建日志窗口"
+
+msgid "Workspace is missing. Clone it before building."
+msgstr "工作目录不存在。请先克隆后再构建。"
+
+msgid "System"
+msgstr "系统"
+
+msgid "Repositories"
+msgstr "软件源"
+
+msgid "Language and region"
+msgstr "语言与区域"
+
+msgid "Build environment"
+msgstr "构建环境"
+
+msgid "Ubuntu suite"
+msgstr "Ubuntu 套件"
+
+msgid "Distribution name"
+msgstr "发行版名称"
+
+msgid "Display name"
+msgstr "显示名称"
+
+msgid "Version"
+msgstr "版本"
+
+msgid "Architecture"
+msgstr "架构"
+
+msgid "APT mirror"
+msgstr "APT 镜像"
+
+msgid "APKG server"
+msgstr "APKG 服务器"
+
+msgid "Signing certificate"
+msgstr "签名证书"
+
+msgid "APT config package"
+msgstr "APT 配置包"
+
+msgid "Language pack codes"
+msgstr "语言包代码"
+
+msgid "Live regions"
+msgstr "Live 区域"
+
+msgid "Frontend"
+msgstr "前端"
+
+msgid "Build locale"
+msgstr "构建区域设置"
+
+msgid "Build language"
+msgstr "构建语言"
+
+msgid "Language list"
+msgstr "语言列表"
+

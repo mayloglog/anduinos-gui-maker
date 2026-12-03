@@ -1,0 +1,115 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: anduinos-gui-maker 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/AiursoftWeb/AnduinOS-Packages/issues\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: pl\n"
+
+#. Polski
+msgid "AnduinOS GUI Maker"
+msgstr "AnduinOS GUI Maker"
+
+msgid "Configure and build AnduinOS ISO images"
+msgstr "Konfiguruj i buduj obrazy ISO AnduinOS"
+
+msgid "Workspace"
+msgstr "Obszar roboczy"
+
+msgid "Select..."
+msgstr "Wybierz..."
+
+msgid "Clone AnduinOS-2"
+msgstr "Klonuj AnduinOS-2"
+
+msgid "Save configuration"
+msgstr "Zapisz konfigurację"
+
+msgid "Install dependencies (Polkit)"
+msgstr "Zainstaluj zależności (Polkit)"
+
+msgid "Build in terminal"
+msgstr "Buduj w terminalu"
+
+msgid "Build"
+msgstr "Buduj"
+
+msgid "Build log"
+msgstr "Dziennik budowania"
+
+msgid "Build started. Follow the log for progress."
+msgstr "Budowanie rozpoczęte. Postęp śledź w dzienniku."
+
+msgid "Cloning AnduinOS-2 workspace..."
+msgstr "Klonowanie obszaru roboczego AnduinOS-2..."
+
+msgid "Configuration saved."
+msgstr "Konfiguracja zapisana."
+
+msgid "No supported terminal emulator found"
+msgstr "Nie znaleziono obsługiwanego emulatora terminala"
+
+msgid "Show build log window"
+msgstr "Pokaż okno dziennika budowania"
+
+msgid "Workspace is missing. Clone it before building."
+msgstr "Brak obszaru roboczego. Sklonuj go przed budowaniem."
+
+msgid "System"
+msgstr "System"
+
+msgid "Repositories"
+msgstr "Repozytoria"
+
+msgid "Language and region"
+msgstr "Język i region"
+
+msgid "Build environment"
+msgstr "Środowisko budowania"
+
+msgid "Ubuntu suite"
+msgstr "Seria Ubuntu"
+
+msgid "Distribution name"
+msgstr "Nazwa dystrybucji"
+
+msgid "Display name"
+msgstr "Nazwa wyświetlana"
+
+msgid "Version"
+msgstr "Wersja"
+
+msgid "Architecture"
+msgstr "Architektura"
+
+msgid "APT mirror"
+msgstr "Lustro APT"
+
+msgid "APKG server"
+msgstr "Serwer APKG"
+
+msgid "Signing certificate"
+msgstr "Certyfikat podpisu"
+
+msgid "APT config package"
+msgstr "Pakiet konfiguracji APT"
+
+msgid "Language pack codes"
+msgstr "Kody pakietów językowych"
+
+msgid "Live regions"
+msgstr "Regiony Live"
+
+msgid "Frontend"
+msgstr "Frontend"
+
+msgid "Build locale"
+msgstr "Lokalizacja budowania"
+
+msgid "Build language"
+msgstr "Język budowania"
+
+msgid "Language list"
+msgstr "Lista języków"
+

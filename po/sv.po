@@ -1,0 +1,115 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: anduinos-gui-maker 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/AiursoftWeb/AnduinOS-Packages/issues\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: sv\n"
+
+#. Svenska
+msgid "AnduinOS GUI Maker"
+msgstr "AnduinOS GUI Maker"
+
+msgid "Configure and build AnduinOS ISO images"
+msgstr "Konfigurera och bygg AnduinOS ISO-avbilder"
+
+msgid "Workspace"
+msgstr "Arbetsyta"
+
+msgid "Select..."
+msgstr "Välj..."
+
+msgid "Clone AnduinOS-2"
+msgstr "Klona AnduinOS-2"
+
+msgid "Save configuration"
+msgstr "Spara konfiguration"
+
+msgid "Install dependencies (Polkit)"
+msgstr "Installera beroenden (Polkit)"
+
+msgid "Build in terminal"
+msgstr "Bygg i terminalen"
+
+msgid "Build"
+msgstr "Bygg"
+
+msgid "Build log"
+msgstr "Bygglogg"
+
+msgid "Build started. Follow the log for progress."
+msgstr "Bygget har startat. Följ förloppet i loggen."
+
+msgid "Cloning AnduinOS-2 workspace..."
+msgstr "Klonar AnduinOS-2-arbetsytan..."
+
+msgid "Configuration saved."
+msgstr "Konfigurationen sparades."
+
+msgid "No supported terminal emulator found"
+msgstr "Ingen kompatibel terminalemulator hittades"
+
+msgid "Show build log window"
+msgstr "Visa byggloggfönstret"
+
+msgid "Workspace is missing. Clone it before building."
+msgstr "Arbetsytan saknas. Klona den före bygget."
+
+msgid "System"
+msgstr "System"
+
+msgid "Repositories"
+msgstr "Paketkällor"
+
+msgid "Language and region"
+msgstr "Språk och region"
+
+msgid "Build environment"
+msgstr "Byggmiljö"
+
+msgid "Ubuntu suite"
+msgstr "Ubuntu-serie"
+
+msgid "Distribution name"
+msgstr "Distributionens namn"
+
+msgid "Display name"
+msgstr "Visningsnamn"
+
+msgid "Version"
+msgstr "Version"
+
+msgid "Architecture"
+msgstr "Arkitektur"
+
+msgid "APT mirror"
+msgstr "APT-spegel"
+
+msgid "APKG server"
+msgstr "APKG-server"
+
+msgid "Signing certificate"
+msgstr "Signeringscertifikat"
+
+msgid "APT config package"
+msgstr "APT-konfigurationspaket"
+
+msgid "Language pack codes"
+msgstr "Språkpaketkoder"
+
+msgid "Live regions"
+msgstr "Live-regioner"
+
+msgid "Frontend"
+msgstr "Frontend"
+
+msgid "Build locale"
+msgstr "Bygglokal"
+
+msgid "Build language"
+msgstr "Byggspråk"
+
+msgid "Language list"
+msgstr "Språklista"
+

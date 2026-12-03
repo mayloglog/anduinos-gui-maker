@@ -1,0 +1,115 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: anduinos-gui-maker 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/AiursoftWeb/AnduinOS-Packages/issues\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: hr\n"
+
+#. Hrvatski
+msgid "AnduinOS GUI Maker"
+msgstr "AnduinOS GUI Maker"
+
+msgid "Configure and build AnduinOS ISO images"
+msgstr "Konfigurirajte i izgradite AnduinOS ISO slike"
+
+msgid "Workspace"
+msgstr "Radni prostor"
+
+msgid "Select..."
+msgstr "Odaberi..."
+
+msgid "Clone AnduinOS-2"
+msgstr "Kloniraj AnduinOS-2"
+
+msgid "Save configuration"
+msgstr "Spremi konfiguraciju"
+
+msgid "Install dependencies (Polkit)"
+msgstr "Instaliraj zavisnosti (Polkit)"
+
+msgid "Build in terminal"
+msgstr "Izgradi u terminalu"
+
+msgid "Build"
+msgstr "Izgradi"
+
+msgid "Build log"
+msgstr "Dnevnik izgradnje"
+
+msgid "Build started. Follow the log for progress."
+msgstr "Izgradnja je počela. Pratite napredak u dnevniku."
+
+msgid "Cloning AnduinOS-2 workspace..."
+msgstr "Kloniranje radnog prostora AnduinOS-2..."
+
+msgid "Configuration saved."
+msgstr "Konfiguracija je spremljena."
+
+msgid "No supported terminal emulator found"
+msgstr "Nije pronađen podržani terminalski emulator"
+
+msgid "Show build log window"
+msgstr "Prikaži prozor dnevnika izgradnje"
+
+msgid "Workspace is missing. Clone it before building."
+msgstr "Radni prostor nedostaje. Klonirajte ga prije izgradnje."
+
+msgid "System"
+msgstr "Sustav"
+
+msgid "Repositories"
+msgstr "Skladišta paketa"
+
+msgid "Language and region"
+msgstr "Jezik i regija"
+
+msgid "Build environment"
+msgstr "Okruženje za izgradnju"
+
+msgid "Ubuntu suite"
+msgstr "Ubuntu serija"
+
+msgid "Distribution name"
+msgstr "Naziv distribucije"
+
+msgid "Display name"
+msgstr "Prikazani naziv"
+
+msgid "Version"
+msgstr "Verzija"
+
+msgid "Architecture"
+msgstr "Arhitektura"
+
+msgid "APT mirror"
+msgstr "APT ogledalo"
+
+msgid "APKG server"
+msgstr "APKG poslužitelj"
+
+msgid "Signing certificate"
+msgstr "Potpisni certifikat"
+
+msgid "APT config package"
+msgstr "APT konfiguracijski paket"
+
+msgid "Language pack codes"
+msgstr "Kodovi jezičnih paketa"
+
+msgid "Live regions"
+msgstr "Live regije"
+
+msgid "Frontend"
+msgstr "Frontend"
+
+msgid "Build locale"
+msgstr "Lokalitet izgradnje"
+
+msgid "Build language"
+msgstr "Jezik izgradnje"
+
+msgid "Language list"
+msgstr "Popis jezika"
+

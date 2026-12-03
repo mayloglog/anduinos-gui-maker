@@ -1,0 +1,115 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: anduinos-gui-maker 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/AiursoftWeb/AnduinOS-Packages/issues\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ja\n"
+
+#. 日本語
+msgid "AnduinOS GUI Maker"
+msgstr "AnduinOS GUI Maker"
+
+msgid "Configure and build AnduinOS ISO images"
+msgstr "AnduinOS ISO イメージの設定とビルド"
+
+msgid "Workspace"
+msgstr "ワークスペース"
+
+msgid "Select..."
+msgstr "選択..."
+
+msgid "Clone AnduinOS-2"
+msgstr "AnduinOS-2 をクローン"
+
+msgid "Save configuration"
+msgstr "設定を保存"
+
+msgid "Install dependencies (Polkit)"
+msgstr "依存関係をインストール (Polkit)"
+
+msgid "Build in terminal"
+msgstr "端末でビルド"
+
+msgid "Build"
+msgstr "ビルド"
+
+msgid "Build log"
+msgstr "ビルドログ"
+
+msgid "Build started. Follow the log for progress."
+msgstr "ビルドを開始しました。進行状況はログを確認してください。"
+
+msgid "Cloning AnduinOS-2 workspace..."
+msgstr "AnduinOS-2 ワークスペースをクローン中..."
+
+msgid "Configuration saved."
+msgstr "設定を保存しました。"
+
+msgid "No supported terminal emulator found"
+msgstr "対応する端末エミュレータが見つかりません"
+
+msgid "Show build log window"
+msgstr "ビルドログ ウィンドウを表示"
+
+msgid "Workspace is missing. Clone it before building."
+msgstr "ワークスペースがありません。ビルド前にクローンしてください。"
+
+msgid "System"
+msgstr "システム"
+
+msgid "Repositories"
+msgstr "リポジトリ"
+
+msgid "Language and region"
+msgstr "言語と地域"
+
+msgid "Build environment"
+msgstr "ビルド環境"
+
+msgid "Ubuntu suite"
+msgstr "Ubuntu スイート"
+
+msgid "Distribution name"
+msgstr "ディストリビューション名"
+
+msgid "Display name"
+msgstr "表示名"
+
+msgid "Version"
+msgstr "バージョン"
+
+msgid "Architecture"
+msgstr "アーキテクチャ"
+
+msgid "APT mirror"
+msgstr "APT ミラー"
+
+msgid "APKG server"
+msgstr "APKG サーバー"
+
+msgid "Signing certificate"
+msgstr "署名証明書"
+
+msgid "APT config package"
+msgstr "APT 設定パッケージ"
+
+msgid "Language pack codes"
+msgstr "言語パック コード"
+
+msgid "Live regions"
+msgstr "ライブ地域"
+
+msgid "Frontend"
+msgstr "フロントエンド"
+
+msgid "Build locale"
+msgstr "ビルド ロケール"
+
+msgid "Build language"
+msgstr "ビルド言語"
+
+msgid "Language list"
+msgstr "言語リスト"
+

@@ -1,0 +1,101 @@
+#!/usr/bin/python3
+"""Polkit helper: install missing AnduinOS-2 build dependencies.
+
+Invoked as: pkexec /usr/lib/anduinos-gui-maker/helper <workspace>
+
+The helper never reads a password, never edits an AnduinOS-2 file, and never
+runs the ISO build. Host suite checks are mandatory and apt failures propagate.
+"""
+
+from __future__ import annotations
+
+import os
+import subprocess
+import sys
+from pathlib import Path
+
+BASE = Path(__file__).resolve().parent
+for candidate in (BASE / "anduinos_gui_maker", BASE.parent / "src"):
+    if (candidate / "workspace.py").is_file():
+        sys.path.insert(0, str(candidate))
+        break
+
+import workspace  # noqa: E402
+
+REQUIRED = ("makefile", "args.sh", "build.sh")
+
+
+def invoking_home() -> Path:
+    """Return the home directory of the user who launched pkexec."""
+    import pwd  # available on the Linux target only
+
+    uid = int(os.environ.get("PKEXEC_UID", os.getuid()))
+    return Path(pwd.getpwuid(uid).pw_dir).resolve()
+
+
+def is_under_home(path: Path, home: Path) -> bool:
+    try:
+        return path.resolve().is_relative_to(home.resolve())
+    except (OSError, RuntimeError):
+        return False
+
+
+def checked_workspace(argument: str, home: Path) -> Path:
+    candidate = Path(argument).expanduser()
+    resolved = workspace.validate_workspace(candidate)
+    if not is_under_home(resolved, home):
+        raise workspace.WorkspaceError(
+            "Workspace must be inside the invoking user's home directory"
+        )
+    for name in REQUIRED:
+        if not (resolved / name).is_file() or (resolved / name).is_symlink():
+            raise workspace.WorkspaceError("Refusing to use unsafe path: %s" % name)
+    return resolved
+
+
+def missing_packages(names: list[str]) -> list[str]:
+    missing = []
+    for name in names:
+        result = subprocess.run(
+            ["dpkg-query", "-W", "-f=${db:Status-Status}", name],
+            stdout=subprocess.PIPE,
+            stderr=subprocess.DEVNULL,
+            text=True,
+            check=False,
+        )
+        if result.stdout.strip() != "installed":
+            missing.append(name)
+    return missing
+
+
+def main(argv: list[str]) -> int:
+    if len(argv) != 2:
+        print("Usage: helper <workspace>", file=sys.stderr)
+        return 2
+    try:
+        resolved = checked_workspace(argv[1], invoking_home())
+        workspace.check_host_suite(resolved)
+        dependencies = workspace.read_make_dependencies(resolved)
+        if not dependencies:
+            print("No build dependencies declared in makefile.")
+            return 0
+        missing = missing_packages(dependencies)
+        if not missing:
+            print("All build dependencies are already installed.")
+            return 0
+        print("Refreshing package lists...")
+        subprocess.run(["apt-get", "update"], check=True)
+        print("Installing missing dependencies: %s" % " ".join(missing))
+        subprocess.run(["apt-get", "install", "-y", *missing], check=True)
+        print("Build dependencies installed.")
+        return 0
+    except workspace.WorkspaceError as error:
+        print("Refused: %s" % error, file=sys.stderr)
+        return 2
+    except subprocess.CalledProcessError as error:
+        print("Package management failed with exit code %d." % error.returncode, file=sys.stderr)
+        return error.returncode
+
+
+if __name__ == "__main__":
+    raise SystemExit(main(sys.argv))

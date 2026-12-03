@@ -1,0 +1,115 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: anduinos-gui-maker 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/AiursoftWeb/AnduinOS-Packages/issues\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: de\n"
+
+#. Deutsch
+msgid "AnduinOS GUI Maker"
+msgstr "AnduinOS GUI Maker"
+
+msgid "Configure and build AnduinOS ISO images"
+msgstr "AnduinOS ISO-Abbilder konfigurieren und erstellen"
+
+msgid "Workspace"
+msgstr "Arbeitsbereich"
+
+msgid "Select..."
+msgstr "Auswählen..."
+
+msgid "Clone AnduinOS-2"
+msgstr "AnduinOS-2 klonen"
+
+msgid "Save configuration"
+msgstr "Konfiguration speichern"
+
+msgid "Install dependencies (Polkit)"
+msgstr "Abhängigkeiten installieren (Polkit)"
+
+msgid "Build in terminal"
+msgstr "Im Terminal erstellen"
+
+msgid "Build"
+msgstr "Erstellen"
+
+msgid "Build log"
+msgstr "Erstellungsprotokoll"
+
+msgid "Build started. Follow the log for progress."
+msgstr "Erstellung gestartet. Den Fortschritt im Protokoll verfolgen."
+
+msgid "Cloning AnduinOS-2 workspace..."
+msgstr "AnduinOS-2-Arbeitsbereich wird geklont..."
+
+msgid "Configuration saved."
+msgstr "Konfiguration gespeichert."
+
+msgid "No supported terminal emulator found"
+msgstr "Kein unterstützter Terminalemulator gefunden"
+
+msgid "Show build log window"
+msgstr "Erstellungsprotokollfenster anzeigen"
+
+msgid "Workspace is missing. Clone it before building."
+msgstr "Arbeitsbereich fehlt. Vor dem Erstellen klonen."
+
+msgid "System"
+msgstr "System"
+
+msgid "Repositories"
+msgstr "Paketquellen"
+
+msgid "Language and region"
+msgstr "Sprache und Region"
+
+msgid "Build environment"
+msgstr "Erstellungsumgebung"
+
+msgid "Ubuntu suite"
+msgstr "Ubuntu-Suite"
+
+msgid "Distribution name"
+msgstr "Name der Distribution"
+
+msgid "Display name"
+msgstr "Anzeigename"
+
+msgid "Version"
+msgstr "Version"
+
+msgid "Architecture"
+msgstr "Architektur"
+
+msgid "APT mirror"
+msgstr "APT-Spiegel"
+
+msgid "APKG server"
+msgstr "APKG-Server"
+
+msgid "Signing certificate"
+msgstr "Signaturzertifikat"
+
+msgid "APT config package"
+msgstr "APT-Konfigurationspaket"
+
+msgid "Language pack codes"
+msgstr "Sprachpaket-Codes"
+
+msgid "Live regions"
+msgstr "Live-Regionen"
+
+msgid "Frontend"
+msgstr "Frontend"
+
+msgid "Build locale"
+msgstr "Erstellungs-Locale"
+
+msgid "Build language"
+msgstr "Erstellungssprache"
+
+msgid "Language list"
+msgstr "Sprachliste"
+

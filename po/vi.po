@@ -1,0 +1,115 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: anduinos-gui-maker 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/AiursoftWeb/AnduinOS-Packages/issues\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: vi\n"
+
+#. Tiếng Việt
+msgid "AnduinOS GUI Maker"
+msgstr "AnduinOS GUI Maker"
+
+msgid "Configure and build AnduinOS ISO images"
+msgstr "Cấu hình và tạo ảnh ISO AnduinOS"
+
+msgid "Workspace"
+msgstr "Không gian làm việc"
+
+msgid "Select..."
+msgstr "Chọn..."
+
+msgid "Clone AnduinOS-2"
+msgstr "Sao chép AnduinOS-2"
+
+msgid "Save configuration"
+msgstr "Lưu cấu hình"
+
+msgid "Install dependencies (Polkit)"
+msgstr "Cài đặt các phụ thuộc (Polkit)"
+
+msgid "Build in terminal"
+msgstr "Tạo trong terminal"
+
+msgid "Build"
+msgstr "Tạo"
+
+msgid "Build log"
+msgstr "Nhật ký tạo"
+
+msgid "Build started. Follow the log for progress."
+msgstr "Đã bắt đầu tạo. Theo dõi tiến độ trong nhật ký."
+
+msgid "Cloning AnduinOS-2 workspace..."
+msgstr "Đang sao chép không gian làm việc AnduinOS-2..."
+
+msgid "Configuration saved."
+msgstr "Đã lưu cấu hình."
+
+msgid "No supported terminal emulator found"
+msgstr "Không tìm thấy trình giả lập terminal được hỗ trợ"
+
+msgid "Show build log window"
+msgstr "Hiện cửa sổ nhật ký tạo"
+
+msgid "Workspace is missing. Clone it before building."
+msgstr "Thiếu không gian làm việc. Hãy sao chép trước khi tạo."
+
+msgid "System"
+msgstr "Hệ thống"
+
+msgid "Repositories"
+msgstr "Kho gói"
+
+msgid "Language and region"
+msgstr "Ngôn ngữ và khu vực"
+
+msgid "Build environment"
+msgstr "Môi trường tạo"
+
+msgid "Ubuntu suite"
+msgstr "Dòng Ubuntu"
+
+msgid "Distribution name"
+msgstr "Tên bản phân phối"
+
+msgid "Display name"
+msgstr "Tên hiển thị"
+
+msgid "Version"
+msgstr "Phiên bản"
+
+msgid "Architecture"
+msgstr "Kiến trúc"
+
+msgid "APT mirror"
+msgstr "Gương APT"
+
+msgid "APKG server"
+msgstr "Máy chủ APKG"
+
+msgid "Signing certificate"
+msgstr "Chứng thư ký"
+
+msgid "APT config package"
+msgstr "Gói cấu hình APT"
+
+msgid "Language pack codes"
+msgstr "Mã gói ngôn ngữ"
+
+msgid "Live regions"
+msgstr "Vùng Live"
+
+msgid "Frontend"
+msgstr "Frontend"
+
+msgid "Build locale"
+msgstr "Địa phương tạo"
+
+msgid "Build language"
+msgstr "Ngôn ngữ tạo"
+
+msgid "Language list"
+msgstr "Danh sách ngôn ngữ"
+

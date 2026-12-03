@@ -1,0 +1,115 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: anduinos-gui-maker 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/AiursoftWeb/AnduinOS-Packages/issues\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: th\n"
+
+#. ภาษาไทย
+msgid "AnduinOS GUI Maker"
+msgstr "AnduinOS GUI Maker"
+
+msgid "Configure and build AnduinOS ISO images"
+msgstr "กำหนดค่าและสร้างภาพ ISO ของ AnduinOS"
+
+msgid "Workspace"
+msgstr "พื้นที่ทำงาน"
+
+msgid "Select..."
+msgstr "เลือก..."
+
+msgid "Clone AnduinOS-2"
+msgstr "โคลน AnduinOS-2"
+
+msgid "Save configuration"
+msgstr "บันทึกการกำหนดค่า"
+
+msgid "Install dependencies (Polkit)"
+msgstr "ติดตั้งส่วนพึ่งพา (Polkit)"
+
+msgid "Build in terminal"
+msgstr "สร้างในเทอร์มินัล"
+
+msgid "Build"
+msgstr "สร้าง"
+
+msgid "Build log"
+msgstr "บันทึกการสร้าง"
+
+msgid "Build started. Follow the log for progress."
+msgstr "เริ่มการสร้างแล้ว ติดตามความคืบหน้าในบันทึก"
+
+msgid "Cloning AnduinOS-2 workspace..."
+msgstr "กำลังโคลนพื้นที่ทำงาน AnduinOS-2..."
+
+msgid "Configuration saved."
+msgstr "บันทึกการกำหนดค่าแล้ว"
+
+msgid "No supported terminal emulator found"
+msgstr "ไม่พบโปรแกรมจำลองเทอร์มินัลที่รองรับ"
+
+msgid "Show build log window"
+msgstr "แสดงหน้าต่างบันทึกการสร้าง"
+
+msgid "Workspace is missing. Clone it before building."
+msgstr "ไม่มีพื้นที่ทำงาน กรุณาโคลนก่อนสร้าง"
+
+msgid "System"
+msgstr "ระบบ"
+
+msgid "Repositories"
+msgstr "ที่เก็บแพ็กเกจ"
+
+msgid "Language and region"
+msgstr "ภาษาและภูมิภาค"
+
+msgid "Build environment"
+msgstr "สภาพแวดล้อมการสร้าง"
+
+msgid "Ubuntu suite"
+msgstr "ชุด Ubuntu"
+
+msgid "Distribution name"
+msgstr "ชื่อการแจกจ่าย"
+
+msgid "Display name"
+msgstr "ชื่อที่แสดง"
+
+msgid "Version"
+msgstr "เวอร์ชัน"
+
+msgid "Architecture"
+msgstr "สถาปัตยกรรม"
+
+msgid "APT mirror"
+msgstr "กระจก APT"
+
+msgid "APKG server"
+msgstr "เซิร์ฟเวอร์ APKG"
+
+msgid "Signing certificate"
+msgstr "ใบรับรองการเซ็น"
+
+msgid "APT config package"
+msgstr "แพ็กเกจกำหนดค่า APT"
+
+msgid "Language pack codes"
+msgstr "รหัสแพ็กเกจภาษา"
+
+msgid "Live regions"
+msgstr "ภูมิภาคแบบสด"
+
+msgid "Frontend"
+msgstr "ส่วนหน้า"
+
+msgid "Build locale"
+msgstr "ตำแหน่งเฉพาะที่การสร้าง"
+
+msgid "Build language"
+msgstr "ภาษาการสร้าง"
+
+msgid "Language list"
+msgstr "รายการภาษา"
+

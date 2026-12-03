@@ -1,0 +1,115 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: anduinos-gui-maker 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/AiursoftWeb/AnduinOS-Packages/issues\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: id\n"
+
+#. Bahasa Indonesia
+msgid "AnduinOS GUI Maker"
+msgstr "AnduinOS GUI Maker"
+
+msgid "Configure and build AnduinOS ISO images"
+msgstr "Konfigurasi dan bangun image ISO AnduinOS"
+
+msgid "Workspace"
+msgstr "Ruang kerja"
+
+msgid "Select..."
+msgstr "Pilih..."
+
+msgid "Clone AnduinOS-2"
+msgstr "Klon AnduinOS-2"
+
+msgid "Save configuration"
+msgstr "Simpan konfigurasi"
+
+msgid "Install dependencies (Polkit)"
+msgstr "Instal dependensi (Polkit)"
+
+msgid "Build in terminal"
+msgstr "Bangun di terminal"
+
+msgid "Build"
+msgstr "Bangun"
+
+msgid "Build log"
+msgstr "Log pembangunan"
+
+msgid "Build started. Follow the log for progress."
+msgstr "Pembangunan dimulai. Ikuti log untuk progresnya."
+
+msgid "Cloning AnduinOS-2 workspace..."
+msgstr "Mengklon ruang kerja AnduinOS-2..."
+
+msgid "Configuration saved."
+msgstr "Konfigurasi tersimpan."
+
+msgid "No supported terminal emulator found"
+msgstr "Tidak ada emulator terminal yang didukung"
+
+msgid "Show build log window"
+msgstr "Tampilkan jendela log pembangunan"
+
+msgid "Workspace is missing. Clone it before building."
+msgstr "Ruang kerja tidak ada. Klon terlebih dahulu sebelum membangun."
+
+msgid "System"
+msgstr "Sistem"
+
+msgid "Repositories"
+msgstr "Repositori"
+
+msgid "Language and region"
+msgstr "Bahasa dan wilayah"
+
+msgid "Build environment"
+msgstr "Lingkungan pembangunan"
+
+msgid "Ubuntu suite"
+msgstr "Seri Ubuntu"
+
+msgid "Distribution name"
+msgstr "Nama distribusi"
+
+msgid "Display name"
+msgstr "Nama tampilan"
+
+msgid "Version"
+msgstr "Versi"
+
+msgid "Architecture"
+msgstr "Arsitektur"
+
+msgid "APT mirror"
+msgstr "Mirror APT"
+
+msgid "APKG server"
+msgstr "Server APKG"
+
+msgid "Signing certificate"
+msgstr "Sertifikat penandatanganan"
+
+msgid "APT config package"
+msgstr "Paket konfigurasi APT"
+
+msgid "Language pack codes"
+msgstr "Kode paket bahasa"
+
+msgid "Live regions"
+msgstr "Wilayah Live"
+
+msgid "Frontend"
+msgstr "Frontend"
+
+msgid "Build locale"
+msgstr "Lokale pembangunan"
+
+msgid "Build language"
+msgstr "Bahasa pembangunan"
+
+msgid "Language list"
+msgstr "Daftar bahasa"
+

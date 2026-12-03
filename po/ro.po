@@ -1,0 +1,115 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: anduinos-gui-maker 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/AiursoftWeb/AnduinOS-Packages/issues\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ro\n"
+
+#. Română
+msgid "AnduinOS GUI Maker"
+msgstr "AnduinOS GUI Maker"
+
+msgid "Configure and build AnduinOS ISO images"
+msgstr "Configurează și construiește imagini ISO AnduinOS"
+
+msgid "Workspace"
+msgstr "Spațiu de lucru"
+
+msgid "Select..."
+msgstr "Selectează..."
+
+msgid "Clone AnduinOS-2"
+msgstr "Clonează AnduinOS-2"
+
+msgid "Save configuration"
+msgstr "Salvează configurația"
+
+msgid "Install dependencies (Polkit)"
+msgstr "Instalează dependențele (Polkit)"
+
+msgid "Build in terminal"
+msgstr "Construiește în terminal"
+
+msgid "Build"
+msgstr "Construiește"
+
+msgid "Build log"
+msgstr "Jurnal de construire"
+
+msgid "Build started. Follow the log for progress."
+msgstr "Construirea a început. Urmărește progresul în jurnal."
+
+msgid "Cloning AnduinOS-2 workspace..."
+msgstr "Clonare spațiu de lucru AnduinOS-2..."
+
+msgid "Configuration saved."
+msgstr "Configurația a fost salvată."
+
+msgid "No supported terminal emulator found"
+msgstr "Nu a fost găsit niciun emulator de terminal acceptat"
+
+msgid "Show build log window"
+msgstr "Afișează fereastra jurnalului de construire"
+
+msgid "Workspace is missing. Clone it before building."
+msgstr "Spațiul de lucru lipsește. Clonează-l înainte de construire."
+
+msgid "System"
+msgstr "Sistem"
+
+msgid "Repositories"
+msgstr "Depozite"
+
+msgid "Language and region"
+msgstr "Limbă și regiune"
+
+msgid "Build environment"
+msgstr "Mediu de construire"
+
+msgid "Ubuntu suite"
+msgstr "Seria Ubuntu"
+
+msgid "Distribution name"
+msgstr "Numele distribuției"
+
+msgid "Display name"
+msgstr "Nume afișat"
+
+msgid "Version"
+msgstr "Versiune"
+
+msgid "Architecture"
+msgstr "Arhitectură"
+
+msgid "APT mirror"
+msgstr "Oglinda APT"
+
+msgid "APKG server"
+msgstr "Server APKG"
+
+msgid "Signing certificate"
+msgstr "Certificat de semnare"
+
+msgid "APT config package"
+msgstr "Pachet de configurare APT"
+
+msgid "Language pack codes"
+msgstr "Coduri pachete de limbă"
+
+msgid "Live regions"
+msgstr "Regiuni Live"
+
+msgid "Frontend"
+msgstr "Frontend"
+
+msgid "Build locale"
+msgstr "Localitate de construire"
+
+msgid "Build language"
+msgstr "Limba de construire"
+
+msgid "Language list"
+msgstr "Lista limbilor"
+

@@ -1,0 +1,13 @@
+# Add this job to the root .gitlab-ci.yml in AiursoftWeb/AnduinOS-Packages.
+# The existing lint-all, test-all and verify-ci-package-needs jobs discover
+# every directory containing an *.aosproj file automatically; this stanza only
+# publishes the package. Keep the job name identical to the PackageName.
+
+anduinos-gui-maker:
+  extends: .publish
+  needs:
+    - lint-all
+    - verify-ci-package-needs
+    - test-all
+  variables:
+    PACKAGE_DIR: anduinos-gui-maker

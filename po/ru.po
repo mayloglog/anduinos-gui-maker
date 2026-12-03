@@ -1,0 +1,115 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: anduinos-gui-maker 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/AiursoftWeb/AnduinOS-Packages/issues\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru\n"
+
+#. Русский
+msgid "AnduinOS GUI Maker"
+msgstr "AnduinOS GUI Maker"
+
+msgid "Configure and build AnduinOS ISO images"
+msgstr "Настройка и сборка ISO-образов AnduinOS"
+
+msgid "Workspace"
+msgstr "Рабочее пространство"
+
+msgid "Select..."
+msgstr "Выбрать..."
+
+msgid "Clone AnduinOS-2"
+msgstr "Клонировать AnduinOS-2"
+
+msgid "Save configuration"
+msgstr "Сохранить конфигурацию"
+
+msgid "Install dependencies (Polkit)"
+msgstr "Установить зависимости (Polkit)"
+
+msgid "Build in terminal"
+msgstr "Сборка в терминале"
+
+msgid "Build"
+msgstr "Сборка"
+
+msgid "Build log"
+msgstr "Журнал сборки"
+
+msgid "Build started. Follow the log for progress."
+msgstr "Сборка начата. Следите за ходом в журнале."
+
+msgid "Cloning AnduinOS-2 workspace..."
+msgstr "Клонирование рабочего пространства AnduinOS-2..."
+
+msgid "Configuration saved."
+msgstr "Конфигурация сохранена."
+
+msgid "No supported terminal emulator found"
+msgstr "Поддерживаемый эмулятор терминала не найден"
+
+msgid "Show build log window"
+msgstr "Показать окно журнала сборки"
+
+msgid "Workspace is missing. Clone it before building."
+msgstr "Рабочее пространство отсутствует. Клонируйте его перед сборкой."
+
+msgid "System"
+msgstr "Система"
+
+msgid "Repositories"
+msgstr "Репозитории"
+
+msgid "Language and region"
+msgstr "Язык и регион"
+
+msgid "Build environment"
+msgstr "Среда сборки"
+
+msgid "Ubuntu suite"
+msgstr "Серия Ubuntu"
+
+msgid "Distribution name"
+msgstr "Название дистрибутива"
+
+msgid "Display name"
+msgstr "Отображаемое имя"
+
+msgid "Version"
+msgstr "Версия"
+
+msgid "Architecture"
+msgstr "Архитектура"
+
+msgid "APT mirror"
+msgstr "Зеркало APT"
+
+msgid "APKG server"
+msgstr "Сервер APKG"
+
+msgid "Signing certificate"
+msgstr "Сертификат подписи"
+
+msgid "APT config package"
+msgstr "Пакет конфигурации APT"
+
+msgid "Language pack codes"
+msgstr "Коды языковых пакетов"
+
+msgid "Live regions"
+msgstr "Регионы Live"
+
+msgid "Frontend"
+msgstr "Frontend"
+
+msgid "Build locale"
+msgstr "Локаль сборки"
+
+msgid "Build language"
+msgstr "Язык сборки"
+
+msgid "Language list"
+msgstr "Список языков"
+

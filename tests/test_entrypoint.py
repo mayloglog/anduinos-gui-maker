@@ -20,6 +20,15 @@ class Base:
     def __init__(self, *args, **kwargs):
         pass
 
+    def add_action(self, *args, **kwargs):
+        pass
+
+    def connect(self, *args, **kwargs):
+        pass
+
+    def set_accels_for_action(self, *args, **kwargs):
+        pass
+
 class Application(Base):
     pass
 
@@ -116,6 +125,29 @@ class EntrypointTests(unittest.TestCase):
             )
             self.assertEqual(result.returncode, 0, result.stderr)
             self.assertIn("--workspace", result.stdout)
+
+    def test_application_initialization_does_not_touch_window_callbacks(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            temp = Path(directory)
+            installed, stub = self.build_installed_tree(temp)
+            env = dict(os.environ)
+            env["PYTHONPATH"] = os.pathsep.join((str(stub), str(installed)))
+            script = """\
+import argparse
+from anduinos_gui_maker.anduinos_gui_maker import GuiMakerApplication
+GuiMakerApplication(argparse.Namespace(workspace=None, helper=None, terminal=None))
+print('init ok')
+"""
+            result = subprocess.run(
+                [sys.executable, "-c", script],
+                cwd=installed,
+                env=env,
+                capture_output=True,
+                text=True,
+                timeout=30,
+            )
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertIn("init ok", result.stdout)
 
     def test_installed_script_fallback_imports(self) -> None:
         with tempfile.TemporaryDirectory() as directory:

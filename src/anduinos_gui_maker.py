@@ -66,16 +66,9 @@ class GuiMakerApplication(Adw.Application):
             flags=Gio.ApplicationFlags.DEFAULT_FLAGS,
         )
         self.options = options
-        self.create_action("save", self._on_save)
-        self.create_action("clone", self._on_clone)
-        self.create_action("build", self._on_build)
-        self.create_action("dependencies", self._on_dependencies)
+        # Actions are window-scoped; the callbacks live on GuiMakerWindow.
+        # The win.save accelerator remains registered here on the application.
         self.set_accels_for_action("win.save", ["<Control>s"])
-
-    def create_action(self, name: str, callback) -> None:
-        action = Gio.SimpleAction.new(name, None)
-        action.connect("activate", callback)
-        self.add_action(action)
 
     def do_activate(self) -> None:
         window = self.get_active_window()
@@ -122,7 +115,20 @@ class GuiMakerWindow(Adw.ApplicationWindow):
         self.workspace_entry.set_text(str(self._default_workspace()))
         self._load_configuration()
 
+        for name, callback in (
+            ("save", self._on_save),
+            ("clone", self._on_clone),
+            ("build", self._on_build),
+            ("dependencies", self._on_dependencies),
+        ):
+            self.create_action(name, callback)
+
     # -- widget construction ------------------------------------------------
+    def create_action(self, name: str, callback) -> None:
+        action = Gio.SimpleAction.new(name, None)
+        action.connect("activate", callback)
+        self.add_action(action)
+
     def _default_workspace(self) -> Path:
         if self.options.workspace:
             return Path(self.options.workspace).expanduser()

@@ -80,6 +80,15 @@ from `ci/gitlab-ci.yml.snippet` to the root `.gitlab-ci.yml`. The existing
 jobs discover the package automatically through `*.aosproj`, `*/po/*.pot`,
 desktop files and PolicyKit files.
 
+## GitHub Actions
+
+`.github/workflows/cl.yml` builds the same package matrix on GitHub. It
+installs .NET 10 and the `Aiursoft.Apkg.Client` tool, runs the unit tests,
+executes `apkg build --all`, and uploads `bin/*.deb` plus `bin/SHA256SUMS` as
+an artifact. Pushing a `v*` tag also attaches those files to the GitHub
+release. No API key or repository credentials are needed for building;
+publishing to the Apkg repository is still handled by the GitLab pipeline.
+
 ## Tests
 
 ```bash

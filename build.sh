@@ -14,9 +14,11 @@ echo "Compiling gettext catalogs..."
 bash "$SCRIPT_DIR/compile-locales.sh"
 
 echo "Staging anduinos-gui-maker for architecture: $ARCH"
+# apkg owns obj/<suite>_<arch> and creates DEBIAN/ there before prebuild runs.
+# Never delete the whole obj/ directory here; only refresh our own inputs.
 BIN_DIR="$SCRIPT_DIR/obj/usr/bin"
 LIB_DIR="$SCRIPT_DIR/obj/usr/lib/anduinos-gui-maker"
-rm -rf "$SCRIPT_DIR/obj"
+rm -rf "$SCRIPT_DIR/obj/usr"
 mkdir -p "$BIN_DIR" "$LIB_DIR"
 
 cp "$SCRIPT_DIR/src/anduinos_gui_maker.py" "$LIB_DIR/anduinos_gui_maker.py"

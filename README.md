@@ -65,8 +65,9 @@ PYTHONPATH=src python3 src/anduinos_gui_maker.py --workspace ~/AnduinOS-2
 ## Packaging
 
 The declarative project file is `anduinos-gui-maker.aosproj`. `build.sh`
-compiles locales and stages the Python modules and helper into `obj/`; it does
-not use `dpkg-deb`, PyInstaller or `pip --break-system-packages`.
+compiles locales and stages the Python modules and helper into `obj/usr/`; it
+never deletes the apkg-owned `obj/<suite>_<arch>/` staging trees. It does not
+use `dpkg-deb`, PyInstaller or `pip --break-system-packages`.
 
 ```bash
 apkg lint
@@ -85,8 +86,7 @@ desktop files and PolicyKit files.
 `.github/workflows/cl.yml` builds the same package matrix on GitHub. It
 installs .NET 10 and the `Aiursoft.Apkg.Client` tool, runs the unit tests,
 executes `apkg build --all`, and uploads `bin/*.deb` plus `bin/SHA256SUMS` as
-an artifact. Pushing a `v*` tag also attaches those files to the GitHub
-release. No API key or repository credentials are needed for building;
+an artifact. It does not publish a GitHub Release or push packages anywhere;
 publishing to the Apkg repository is still handled by the GitLab pipeline.
 
 ## Tests

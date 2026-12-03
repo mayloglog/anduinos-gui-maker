@@ -1,0 +1,6 @@
+obj/
+locale/
+__pycache__/
+*.py[cod]
+*.iso
+test-results/
